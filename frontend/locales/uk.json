@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "Завантаження...",
+    "error": "Помилка",
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "points": "Бали",
+    "premium": "Преміум"
+  },
+  "nav": {
+    "home": "Головна",
+    "routes": "Маршрути",
+    "map": "Карта",
+    "challenges": "Випробування",
+    "profile": "Профіль",
+    "login": "Увійти",
+    "register": "Реєстрація",
+    "logout": "Вийти"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "Сталий транспорт у Бельгії",
+    "origin": "Звідки",
+    "destination": "Куди",
+    "search": "Знайти маршрут",
+    "useMyLocation": "Моє місцезнаходження",
+    "optimize": "Оптимізувати"
+  },
+  "routes": {
+    "title": "Оптимізовані маршрути",
+    "searchFirst": "Спочатку знайдіть маршрут",
+    "co2": "CO₂",
+    "time": "Час",
+    "cost": "Вартість",
+    "bike": "Велосипед",
+    "bus": "Автобус",
+    "train": "Поїзд",
+    "electric_car": "Електромобіль",
+    "kg": "кг",
+    "min": "хв",
+    "eur": "€",
+    "bestOption": "Найкращий варіант"
+  },
+  "map": {
+    "title": "Карта",
+    "carbonFootprint": "Вуглецевий слід",
+    "kgLabel": "кг"
+  },
+  "challenges": {
+    "title": "Випробування",
+    "rewardPoints": "балів",
+    "premiumOnly": "Тільки преміум",
+    "noChallenges": "Немає доступних випробувань"
+  },
+  "profile": {
+    "title": "Профіль",
+    "language": "Мова",
+    "region": "Регіон",
+    "points": "Мої бали",
+    "premium": "Преміум користувач",
+    "email": "Email",
+    "password": "Пароль",
+    "login": "Увійти",
+    "register": "Реєстрація"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "points": "نقاط",
+    "premium": "بريميوم"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "routes": "الطرق",
+    "map": "الخريطة",
+    "challenges": "التحديات",
+    "profile": "الملف الشخصي",
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "logout": "تسجيل الخروج"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "تنقل مستدام في بلجيكا",
+    "origin": "المنطلق",
+    "destination": "الوجهة",
+    "search": "البحث عن طريق",
+    "useMyLocation": "استخدام موقعي",
+    "optimize": "تحسين"
+  },
+  "routes": {
+    "title": "طرق محسنة",
+    "searchFirst": "ابحث عن طريق أولاً",
+    "co2": "ثاني أكسيد الكربون",
+    "time": "الوقت",
+    "cost": "التكلفة",
+    "bike": "دراجة",
+    "bus": "حافلة",
+    "train": "قطار",
+    "electric_car": "سيارة كهربائية",
+    "kg": "كغ",
+    "min": "دقيقة",
+    "eur": "€",
+    "bestOption": "أفضل خيار"
+  },
+  "map": {
+    "title": "الخريطة",
+    "carbonFootprint": "البصمة الكربونية",
+    "kgLabel": "كغ"
+  },
+  "challenges": {
+    "title": "التحديات",
+    "rewardPoints": "نقاط",
+    "premiumOnly": "بريميوم فقط",
+    "noChallenges": "لا توجد تحديات متاحة"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "language": "اللغة",
+    "region": "المنطقة",
+    "points": "نقاطي",
+    "premium": "مستخدم بريميوم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login": "تسجيل الدخول",
+    "register": "التسجيل"
+  }
+}

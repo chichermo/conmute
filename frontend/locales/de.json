@@ -1,0 +1,68 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "points": "Punkte",
+    "premium": "Premium"
+  },
+  "nav": {
+    "home": "Start",
+    "guides": "Leitfäden",
+    "routes": "Routen",
+    "map": "Karte",
+    "challenges": "Herausforderungen",
+    "profile": "Profil",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "logout": "Abmelden",
+    "faq": "FAQ"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "Nachhaltige Mobilität in Belgien",
+    "origin": "Ursprung",
+    "destination": "Ziel",
+    "search": "Route suchen",
+    "useMyLocation": "Meinen Standort verwenden",
+    "optimize": "Optimieren"
+  },
+  "routes": {
+    "title": "Optimierte Routen",
+    "searchFirst": "Suchen Sie zuerst nach einer Route",
+    "co2": "CO₂",
+    "time": "Zeit",
+    "cost": "Kosten",
+    "bike": "Fahrrad",
+    "bus": "Bus",
+    "train": "Zug",
+    "electric_car": "Elektroauto",
+    "kg": "kg",
+    "min": "Min",
+    "eur": "€",
+    "bestOption": "Beste Option"
+  },
+  "map": {
+    "title": "Karte",
+    "carbonFootprint": "CO₂-Fußabdruck",
+    "kgLabel": "kg"
+  },
+  "challenges": {
+    "title": "Herausforderungen",
+    "rewardPoints": "Punkte",
+    "premiumOnly": "Nur Premium",
+    "noChallenges": "Keine Herausforderungen verfügbar"
+  },
+  "profile": {
+    "title": "Profil",
+    "language": "Sprache",
+    "region": "Region",
+    "points": "Meine Punkte",
+    "premium": "Premium-Nutzer",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "login": "Anmelden",
+    "register": "Registrieren"
+  }
+}

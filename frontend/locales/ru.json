@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "points": "Очки",
+    "premium": "Премиум"
+  },
+  "nav": {
+    "home": "Главная",
+    "routes": "Маршруты",
+    "map": "Карта",
+    "challenges": "Испытания",
+    "profile": "Профиль",
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "Устойчивая мобильность в Бельгии",
+    "origin": "Откуда",
+    "destination": "Куда",
+    "search": "Найти маршрут",
+    "useMyLocation": "Моё местоположение",
+    "optimize": "Оптимизировать"
+  },
+  "routes": {
+    "title": "Оптимизированные маршруты",
+    "searchFirst": "Сначала найдите маршрут",
+    "co2": "CO₂",
+    "time": "Время",
+    "cost": "Стоимость",
+    "bike": "Велосипед",
+    "bus": "Автобус",
+    "train": "Поезд",
+    "electric_car": "Электромобиль",
+    "kg": "кг",
+    "min": "мин",
+    "eur": "€",
+    "bestOption": "Лучший вариант"
+  },
+  "map": {
+    "title": "Карта",
+    "carbonFootprint": "Углеродный след",
+    "kgLabel": "кг"
+  },
+  "challenges": {
+    "title": "Испытания",
+    "rewardPoints": "очков",
+    "premiumOnly": "Только премиум",
+    "noChallenges": "Нет доступных испытаний"
+  },
+  "profile": {
+    "title": "Профиль",
+    "language": "Язык",
+    "region": "Регион",
+    "points": "Мои очки",
+    "premium": "Премиум пользователь",
+    "email": "Email",
+    "password": "Пароль",
+    "login": "Войти",
+    "register": "Регистрация"
+  }
+}

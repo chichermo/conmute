@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "save": "保存",
+    "cancel": "取消",
+    "points": "积分",
+    "premium": "高级版"
+  },
+  "nav": {
+    "home": "首页",
+    "routes": "路线",
+    "map": "地图",
+    "challenges": "挑战",
+    "profile": "个人资料",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "比利时可持续交通",
+    "origin": "起点",
+    "destination": "终点",
+    "search": "搜索路线",
+    "useMyLocation": "使用我的位置",
+    "optimize": "优化"
+  },
+  "routes": {
+    "title": "优化路线",
+    "searchFirst": "请先搜索路线",
+    "co2": "CO₂",
+    "time": "时间",
+    "cost": "费用",
+    "bike": "自行车",
+    "bus": "公交车",
+    "train": "火车",
+    "electric_car": "电动汽车",
+    "kg": "公斤",
+    "min": "分钟",
+    "eur": "€",
+    "bestOption": "最佳选择"
+  },
+  "map": {
+    "title": "地图",
+    "carbonFootprint": "碳足迹",
+    "kgLabel": "公斤"
+  },
+  "challenges": {
+    "title": "挑战",
+    "rewardPoints": "积分",
+    "premiumOnly": "仅高级版",
+    "noChallenges": "暂无可用挑战"
+  },
+  "profile": {
+    "title": "个人资料",
+    "language": "语言",
+    "region": "地区",
+    "points": "我的积分",
+    "premium": "高级版用户",
+    "email": "电子邮箱",
+    "password": "密码",
+    "login": "登录",
+    "register": "注册"
+  }
+}

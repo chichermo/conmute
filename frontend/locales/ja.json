@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "points": "ポイント",
+    "premium": "プレミアム"
+  },
+  "nav": {
+    "home": "ホーム",
+    "routes": "ルート",
+    "map": "地図",
+    "challenges": "チャレンジ",
+    "profile": "プロフィール",
+    "login": "ログイン",
+    "register": "登録",
+    "logout": "ログアウト"
+  },
+  "home": {
+    "title": "EcoCommute BE",
+    "subtitle": "ベルギーにおける持続可能な移動",
+    "origin": "出発地",
+    "destination": "目的地",
+    "search": "ルート検索",
+    "useMyLocation": "現在地を使用",
+    "optimize": "最適化"
+  },
+  "routes": {
+    "title": "最適化ルート",
+    "searchFirst": "まずルートを検索してください",
+    "co2": "CO₂",
+    "time": "時間",
+    "cost": "費用",
+    "bike": "自転車",
+    "bus": "バス",
+    "train": "電車",
+    "electric_car": "電気自動車",
+    "kg": "kg",
+    "min": "分",
+    "eur": "€",
+    "bestOption": "ベストオプション"
+  },
+  "map": {
+    "title": "地図",
+    "carbonFootprint": "カーボンフットプリント",
+    "kgLabel": "kg"
+  },
+  "challenges": {
+    "title": "チャレンジ",
+    "rewardPoints": "ポイント",
+    "premiumOnly": "プレミアム限定",
+    "noChallenges": "利用可能なチャレンジはありません"
+  },
+  "profile": {
+    "title": "プロフィール",
+    "language": "言語",
+    "region": "地域",
+    "points": "マイポイント",
+    "premium": "プレミアムユーザー",
+    "email": "メール",
+    "password": "パスワード",
+    "login": "ログイン",
+    "register": "登録"
+  }
+}
